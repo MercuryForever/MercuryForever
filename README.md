@@ -3,13 +3,9 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,5,7&height=220&section=header&text=Hey%2C%20I%27m%20MercuryForever%20%E2%9C%A8&fontSize=42&fontAlignY=38&desc=Computer%20Vision%20%C2%B7%20Deep%20Learning%20%C2%B7%20Embodied%20Intelligence&descAlignY=58&descSize=17" width="100%" alt="MercuryForever" />
 
 <a href="https://github.com/MercuryForever">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=7C6CFF&center=true&vCenter=true&width=760&lines=Student+Developer+%F0%9F%8E%93;Python+%C2%B7+C%2B%2B+%2F+C%23+%C2%B7+SQL+%C2%B7+Git+%C2%B7+Linux;Computer+Vision+%26+Deep+Learning+%F0%9F%91%81%EF%B8%8F;HALCON+%C2%B7+OpenCV+%C2%B7+PyTorch+%C2%B7+YOLO" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=350&color=7C6CFF&center=true&vCenter=true&width=760&lines=Student+Developer+%F0%9F%8E%93;Python+%C2%B7+C%2B%2B+%2F+C%23+%C2%B7+SQL+%C2%B7+Git+%C2%B7+Linux;Computer+Vision+%26+Deep+Learning+%F0%9F%91%81%EF%B8%8F;HALCON+%C2%B7+OpenCV+%C2%B7+PyTorch+%C2%B7+YOLO" alt="Typing intro" />
 </a>
 
-<br/>
-
-<img src="https://img.shields.io/badge/Student_Developer-7C6CFF?style=for-the-badge" alt="Student Developer" />
-<img src="https://img.shields.io/badge/Computer_Vision-00C2A8?style=for-the-badge" alt="Computer Vision" />
 
 </div>
 
@@ -39,8 +35,6 @@ mercury = {
 
 ### 💻 编程工程
 
-Python 为主，了解 C++ / C#、SQL；熟悉 Git、Linux。
-
 <div align="center">
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
@@ -54,8 +48,6 @@ Python 为主，了解 C++ / C#、SQL；熟悉 Git、Linux。
 
 ### 👁️ 机器视觉 · 深度学习 · 具身智能
 
-熟练 HALCON 与 OpenCV；熟悉 PyTorch 训练流程，掌握 YOLO 算法使用；熟悉 ROS2。
-
 <div align="center">
 
 <img src="https://img.shields.io/badge/HALCON-00539F?style=for-the-badge" alt="HALCON" />
@@ -67,8 +59,6 @@ Python 为主，了解 C++ / C#、SQL；熟悉 Git、Linux。
 </div>
 
 ### 📊 数据分析与自动化
-
-熟练 Pandas / NumPy / Matplotlib 数据清洗与可视化；掌握 Selenium 自动化、OCR 与爬虫。
 
 <div align="center">
 
@@ -85,7 +75,7 @@ Python 为主，了解 C++ / C#、SQL；熟悉 Git、Linux。
 | 项目 | 它解决什么问题 | 亮点 | 技术栈 |
 |---|---|---|---|
 | 📸 [**ShotGlance**](https://github.com/MercuryForever/ShotGlance) | 看外语界面、论文截图时来回切窗口翻译 | 框选即译、译文贴回原位、本地 OCR、托盘常驻仅约 11.5 MB | OCR · PP-OCR · ONNX Runtime |
-| 🪐 [**Hubdesk**](https://github.com/MercuryForever/hubdesk) | 待办、笔记、日历、项目记忆散落在各处 | 本地优先、多设备同步、CLI / MCP 让 AI Agent 也能读写项目记忆 | Web · PWA · MCP |
+| 🪐 [**Hubdesk**](https://github.com/MercuryForever/hubdesk)（[在线体验](https://mercuryforever.github.io/hubdesk/)） | 待办、笔记、日历、项目记忆散落在各处 | 本地优先、多设备同步、CLI / MCP 让 AI Agent 也能读写项目记忆 | Web · PWA · MCP |
 
 > 💫 **socrans → ShotGlance**：从 socrans 的探索出发，ShotGlance 更专注框选、识别、翻译这条主线，做得更轻、更快。先让机器**看懂屏幕**，再让它**看懂世界**。
 
@@ -102,7 +92,7 @@ Python 为主，了解 C++ / C#、SQL；熟悉 Git、Linux。
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,5,7&height=120&section=footer" width="100%" alt="Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C6CFF,100:00C2A8&height=120&section=footer" width="100%" alt="Footer" />
 
 **Thanks for stopping by! ⭐ 如果某个小工具帮到了你，欢迎点个 Star**
 
